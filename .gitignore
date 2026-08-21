@@ -1,0 +1,30 @@
+# Environment / local settings
+.env
+.venv/
+.python-version
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Runtime files
+crawl_progress.json
+*.log
+
+# EUDAMED data / exports — do not publish
+data/
+exports/
+*.csv
+*.json
+*.jsonl
+*.ndjson
+*.xlsx
+*.parquet
+*.bson
+*.dump
+*.db
+*.sqlite
+*.sqlite3
